@@ -67,7 +67,7 @@ Chocolate-Sales-Analytics-Dashboard/
 ## Dashboard Screenshots
 
 ### 1. Sales Overview
-![Sales Overview](Screenshots/01_Sales_Overview_Dashboard.png)
+![Sales Overview](Screenshots/01_Sales_Overview_dashboard.png)
 
 ### 2. Profit Overview
 ![Profit Overview](Screenshots/02_Profit_Overview_Dashboard.png)
